@@ -1,11 +1,10 @@
+#!/bin/bash
 # ======================================
 # 東北プロコン大人の部出場向けクイズ
 # Date: 2026/12/06 
-# Autor: Yokota Kaoru 
+# Author: Yokota Kaoru 
 # (Funaoka Programming Class)
 # ======================================
-
-#!/bin/bash
 
 cls(){
   echo -e '\e[H\e[2J\c'
