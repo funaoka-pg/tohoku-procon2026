@@ -1,9 +1,9 @@
 FROM debian:bookworm-slim
 
 # ttyd : ブラウザの中に端末を出して、決めたコマンドだけを動かすソフト
-RUN apt-get update \
- && apt-get install -y --no-install-recommends ttyd bash \
- && rm -rf /var/lib/apt/lists/*
+#   Debian bookworm には ttyd のパッケージがないので、公式の配布ファイルを直接入れる
+ADD https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.x86_64 /usr/local/bin/ttyd
+RUN chmod +x /usr/local/bin/ttyd
 
 # 日本語(UTF-8)とフルカラー表示
 ENV LANG=C.UTF-8 TERM=xterm-256color COLORTERM=truecolor
